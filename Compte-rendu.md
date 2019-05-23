@@ -12,7 +12,7 @@
 - Recherche d'une librairie pour faire la différence entre deux chaines de caractères. 
 - Installation et mise en place de la librairie java-diff-utils. 
 - Mise en place de patron de conception Command pour le projet. 
-- Première implémentation d'un filtre permettant de retirer le code
+- Première implémentation d'un filtre permettant de retirer le code du professeur au projet élève. 
 
 ## Recherche d'autre outils 
 - Recherche d'outils permettant l'analyse de fraude dans un code source.
