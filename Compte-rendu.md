@@ -1,5 +1,7 @@
 # 22 / 05 / 2019
 
+## Création des tâches sur GitHub avec création du projet. 
+
 ## Chargement des fichiers modèle et élèves :
 - 1e version du FileReader : Lit un fichier et retourne une collection des lignes du fichier
 - Création d'un type File dans le quel on stockera le fichier lu par le FileReader 
@@ -7,5 +9,12 @@
 - Création d'une classe dézippage qui permet de dézipper une archive 
 
 ## Faire la différence entre le projet élève avec le projet modèle :
-- 
-[A completer par Mathis ou Gael]
+- Recherche d'une librairie pour faire la différence entre deux chaines de caractères. 
+- Installation et mise en place de la librairie java-diff-utils. 
+- Mise en place de patron de conception Command pour le projet. 
+- Première implémentation d'un filtre permettant de retirer le code
+
+## Recherche d'autre outils 
+- Recherche d'outils permettant l'analyse de fraude dans un code source.
+   - Ces outils pourront être utilisés en addition des nos modules de détection de fraude pour apporter une comparaison. 
+
