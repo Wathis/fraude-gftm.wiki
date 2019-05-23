@@ -6,5 +6,5 @@
 ## Documents utiles 
 
 
-- [Télécharger le backlog](https://github.com/Wathis/fraude-gftm/blob/master/backlog_fraude.xlsx)
+- [Télécharger le backlog](https://github.com/Wathis/fraude-gftm/raw/master/backlog_fraude.xlsx)
 
