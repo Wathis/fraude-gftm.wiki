@@ -20,9 +20,9 @@
 
 # 24 / 05 / 2019
 
-# Fonctionnalités de formatage 
+## Fonctionnalités de formatage 
 - Remplacement des mots clés java par XXX. 
 
-# Fonctionnalités de calcul de fraude
-- Calcul du nombre de blocs de chaîne de caractère similaires dans le code d'un élève.  
+## Fonctionnalités de calcul de fraude
+- Calcul du nombre de blocs de chaîne de caractère similaires dans le code d'un élève. Analyse caractère par caractère.
 
