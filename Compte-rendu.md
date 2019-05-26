@@ -1,4 +1,4 @@
-# <span style="color:blue"> 22 / 05 / 2019 </span>
+# 22 / 05 / 2019
 
 ## Création des tâches sur GitHub avec création du projet. 
 
