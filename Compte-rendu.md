@@ -22,6 +22,7 @@
 
 ## Fonctionnalités de formatage 
 - Remplacement des mots clés java par XXX. 
+- Formatage du code source avec la suppression des espaces, tabulations, retour à la ligne et mots séparés par un espace. 
 
 ## Fonctionnalités de calcul de fraude
 - Calcul du nombre de blocs de chaîne de caractère similaires dans le code d'un élève. Analyse caractère par caractère.
