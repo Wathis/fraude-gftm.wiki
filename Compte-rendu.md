@@ -18,3 +18,11 @@
 - Recherche d'outils permettant l'analyse de fraude dans un code source.
    - Ces outils pourront être utilisés en addition des nos modules de détection de fraude pour apporter une comparaison. 
 
+# 24 / 05 / 2019
+
+# Fonctionnalités de formatage 
+- Remplacement des mots clés java par XXX. 
+
+# Fonctionnalités de calcul de fraude
+- Calcul du nombre de blocs de chaîne de caractère similaires dans le code d'un élève.  
+
