@@ -27,3 +27,8 @@
 ## Fonctionnalités de calcul de fraude
 - Calcul du nombre de blocs de chaîne de caractère similaires dans le code d'un élève. Analyse caractère par caractère.
 
+# 26 / 05 / 2019
+
+## Fonctionnalités de calcul de fraude
+- Amélioration du scoring pour l'analyse de bloc similaire. Prenant en considération que en dessous de 5 caractères, ce n'est pas un bloc de code similaire mais du hasard ou un mot clé. ( XXX )
+
