@@ -1,3 +1,15 @@
+# 26/05/2019
+##Calcul du nombre de mots ordonnés faisant partie d'une chaine de caractère 
+-implémentation de la méthode qui sera une potentielle commande 
+-la fonction doit avoir en paramètre une chaine formaté 
+- début d'implémentation des tests
+##Comparaison des noms de variable
+-implémentation effective
+-il reste a tester la fonction
+-la recherche se fait en cherchant les définitions de variable 
+-ne compare pas les noms si les variables sont de types différentes 
+
+
 # 22 / 05 / 2019
 
 ## Création des tâches sur GitHub avec création du projet. 
