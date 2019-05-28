@@ -9,7 +9,6 @@
 -la recherche se fait en cherchant les définitions de variable 
 -ne compare pas les noms si les variables sont de types différentes 
 
-
 # 22 / 05 / 2019
 
 ## Création des tâches sur GitHub avec création du projet. 
@@ -45,3 +44,13 @@
 - Amélioration du scoring pour l'analyse de bloc similaire. Prenant en considération que en dessous de 5 caractères, ce n'est pas un bloc de code similaire mais du hasard ou un mot clé. ( XXX )
 
 # 28 / 05 / 2019
+
+## Fonctionnalités de calcul de fraude
+- Première version de l'analyse des habitudes de codage d'un élève avec l'analyse des formats des variables ou nom de classe ( camelCase ou snakeCase ). 
+
+## Test
+- Ajout des tests pour le dezippage des fichiers 
+- Ajout des tests pour la detection de fraude par noms des variables. 
+
+## Standalone 
+- Développement d'une version standalone en console de l'application permettant de la tester. 
