@@ -56,7 +56,7 @@
 - Développement d'une version standalone en console de l'application permettant de la tester. 
 
 # 29 / 05 / 2019
-## Compte rendu de la review du Sprint 1
+### Compte rendu de la review du Sprint 1
 
 ## Axe d'amélioration
 - Faire des moyennes pour l'analyse des variables pose problème car ça fausse le résultat total.
