@@ -7,5 +7,5 @@
 
 
 - [Télécharger le backlog](https://github.com/Wathis/fraude-gftm/raw/master/backlog_fraude.xlsx)
-- [Télécharger le Burndown Chart - Sprint 1](https://github.com/Wathis/fraude-gftm/blob/master/Burndown_Chart_Sprint1.png)
+- [Télécharger le Burndown Chart - Sprint 1](https://github.com/Wathis/fraude-gftm/raw/master/Burndown_Chart_Sprint1.png)
 
