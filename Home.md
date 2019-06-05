@@ -1,8 +1,11 @@
 ## Navigation
 
 - [Compte rendu sprint 1](https://github.com/Wathis/fraude-gftm/wiki/Compte-rendu-sprint-1) 
-- [Réunion fin de sprint 1](https://github.com/Wathis/fraude-gftm/wiki/R%C3%A9union-fin-sprint-1) 
+- [Réunion fin de sprint 1](https://github.com/Wathis/fraude-gftm/wiki/R%C3%A9union-fin-sprint-1)
 
+## Outils 
+
+- [Intégration continue travis](https://travis-ci.org/Wathis/fraude-gftm) 
 
 ## Documents utiles 
 
