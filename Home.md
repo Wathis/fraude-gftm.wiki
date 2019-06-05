@@ -10,3 +10,6 @@
 - [Télécharger le backlog](https://github.com/Wathis/fraude-gftm/raw/master/backlog_fraude.xlsx)
 - [Télécharger le Burndown Chart - Sprint 1](https://github.com/Wathis/fraude-gftm/raw/master/Burndown_Chart_Sprint1.png)
 
+## Questions à poser
+- On enlève les lignes désignant le nom du package ?
+- Concernant le code en commun à enlever, faut-il que 100% des élèves aient ce code ou alors on définit un seuil pour lequel on considère que c'est un code commun (90% par exemple)
