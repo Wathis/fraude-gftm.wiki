@@ -6,7 +6,7 @@
 ## Outils 
 
 - [Intégration continue travis](https://travis-ci.org/Wathis/fraude-gftm) 
-- [Sonar](https://sonarcloud.io/dashboard?id=Wathis_fraude-gftm) 
+- [Sonar](https://sonarcloud.io/dashboard?id=org.fraude%3Afraude-imt) 
 
 ## Documents utiles 
 
