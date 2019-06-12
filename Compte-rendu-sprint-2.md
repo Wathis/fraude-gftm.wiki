@@ -2,4 +2,16 @@
 
 ## 05/06
 
+- Mise en place des outils Travis et Sonar 
+- Réalisation d'une implémentation d'exportation au CSV. 
+- Changement de l'implémentation d'exportation de CSV au XLSX pour avoir les codes couleurs. 
+- Première implémentation de la suppression du code commun entre tous les élèves. 
+
 ## 07/06
+
+- Réunion de mise en commun. 
+
+## 12/06
+
+- Réalisation de test avec des données réelles comprenant des cas de triche relevant ainsi des bugs ainsi que d'un manque de performance. 
+- Réalisation d'une première IHM en Java FX avec l'écran de sélection de fichier. 
