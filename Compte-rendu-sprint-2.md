@@ -13,5 +13,5 @@
 
 ## 12/06
 
-- Réalisation de test avec des données réelles comprenant des cas de triche relevant ainsi des bugs ainsi que d'un manque de performance. 
+- Réalisation de test avec des données réelles comprenant des cas de triche relevant ainsi des bugs ainsi qu'un manque de performance. 
 - Réalisation d'une première IHM en Java FX avec l'écran de sélection de fichier. 
