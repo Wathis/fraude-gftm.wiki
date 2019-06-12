@@ -2,6 +2,7 @@
 
 - [Compte rendu sprint 1](https://github.com/Wathis/fraude-gftm/wiki/Compte-rendu-sprint-1) 
 - [Réunion fin de sprint 1](https://github.com/Wathis/fraude-gftm/wiki/R%C3%A9union-fin-sprint-1)
+- [Compte rendu sprint 2](https://github.com/Wathis/fraude-gftm/wiki/Compte-rendu-sprint-2) 
 
 ## Outils 
 
