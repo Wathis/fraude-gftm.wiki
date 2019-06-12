@@ -15,4 +15,5 @@
 
 - Réalisation de test avec des données réelles comprenant des cas de triche relevant ainsi des bugs ainsi qu'un manque de performance. 
 - Réalisation d'une première IHM en Java FX avec l'écran de sélection de fichier. 
-- Réalisation d'une première version fonctionnelle du filtre permettant de supprimer le code commun entre tous les élèves, sans modèle du prof
+-Implémentation du classement des etudiants en fonction de leur probabilité de triche
+-Implémentation du classement des etudiants en fonction de leur probabilité de triche
