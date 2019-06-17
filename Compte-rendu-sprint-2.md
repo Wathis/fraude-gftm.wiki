@@ -16,4 +16,10 @@
 - Réalisation de test avec des données réelles comprenant des cas de triche relevant ainsi des bugs ainsi qu'un manque de performance. 
 - Réalisation d'une première IHM en Java FX avec l'écran de sélection de fichier. 
 -Implémentation du classement des etudiants en fonction de leur probabilité de triche
--Implémentation du classement des etudiants en fonction de leur probabilité de triche
+-Implémentation du classement des etudiants en fonction de leur probabilité de triche`
+
+## 14/06 
+
+- Réalisation de l'IHM pour la sélection des filtres et utilisation du logiciel scene builder. 
+- Amélioration de la performance de certaine commandes d'analyse de code. 
+- Réglages de bugs pour le chargement des fichiers dans l'IHM. 
