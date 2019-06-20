@@ -14,6 +14,7 @@
 
 - [Télécharger le backlog](https://github.com/Wathis/fraude-gftm/raw/master/backlog_fraude.xlsx)
 - [Télécharger le Burndown Chart - Sprint 1](https://github.com/Wathis/fraude-gftm/raw/master/Burndown_Chart_Sprint1.png)
+- [Télécharger le Burndown Chart - Sprint 2](https://github.com/Wathis/fraude-gftm/raw/master/Burndown_Chart_Sprint2.png)
 
 ## Questions à poser
 - On enlève les lignes désignant le nom du package ?
